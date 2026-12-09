@@ -1,33 +1,103 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-type="software" data-radius="round" data-buttons="solid" data-motion>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1C1C1C">
 <title>Estos: Tabata &amp; Interval Timer for iPhone</title>
 <meta name="description" content="Estos is a beautiful interval timer for iPhone with a look, motion, palette and sounds of its own. You do the work. Leave the timing to Estos.">
 <meta name="google-site-verification" content="kEEz2Xxo0SPhTRXq_QiwK0BK5PA_avQ7adTQX5vPDJE">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Estos: Tabata &amp; Interval Timer">
 <meta property="og:description" content="A beautiful interval timer for iPhone with a look, motion, palette and sounds of its own. Free on the App Store.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://estos-app.github.io/og-image.png?v=3">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://estos-app.github.io/share.jpg?v=4">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="900">
 <meta property="og:url" content="https://estos-app.github.io/">
 <meta property="og:site_name" content="Estos">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://estos-app.github.io/">
+<link rel="icon" type="image/png" href="/img/icon.png">
+<link rel="apple-touch-icon" href="/img/icon.png">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<meta name="apple-itunes-app" content="app-id=6817765756">
+<meta name="theme-color" content="#ffffff">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
-<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
-<link rel="canonical" href="https://estos-app.github.io/">
-<link rel="icon" type="image/png" href="/assets/icon.png">
-<link rel="apple-touch-icon" href="/assets/icon.png">
-<meta name="apple-itunes-app" content="app-id=6817765756">
-<link rel="preload" href="fonts/Lato-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/Lato-Heavy.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="tokens.css">
+<link rel="preload" href="fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/outfit-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/outfit-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/dm-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/dm-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/dm-mono-latin-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/dm-mono-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+</style>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #ffffff; --p-surface: #f3f3f3; --p-ink: #2e2e2e; --p-muted: #6b6b6b;
+  --p-accent: #1e7e34; --p-accent-ink: #ffffff; --p-action: #1e7e34; --p-action-ink: #ffffff;
+  --p-inv-bg: #2e2e2e; --p-inv-surface: #3a3a3a; --p-inv-ink: #ffffff; --p-inv-muted: #a9a9a9;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #2e2e2e; --p-inv-action: #ffffff; --p-inv-action-ink: #2e2e2e;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-text: "Outfit", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+}
+</style>
 <link rel="stylesheet" href="landing.css">
-<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver" in window){document.documentElement.classList.add("js");setTimeout(function(){if(!window.estosArrive)document.documentElement.classList.remove("js")},3000)}</script>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/line-carries-colour/moment.js">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,19 +116,19 @@
       "@id": "https://estos-app.github.io/#app",
       "name": "Estos: Tabata & Interval Timer",
       "alternateName": "Estos",
-      "description": "Beautiful interval timer with a look, motion, palette and sounds of its own. You do the work. Leave the timing to Estos.",
+      "description": "Estos is a beautiful interval timer for iPhone with a look, motion, palette and sounds of its own. You do the work. Leave the timing to Estos.",
       "url": "https://estos-app.github.io/",
-      "image": "https://estos-app.github.io/assets/icon.png",
+      "image": "https://estos-app.github.io/img/icon.png",
       "screenshot": [
-        "https://estos-app.github.io/media/r1-prep-count.jpg",
-        "https://estos-app.github.io/media/palette-rest-light.jpg",
-        "https://estos-app.github.io/media/palette-setbreak-light.jpg",
-        "https://estos-app.github.io/media/list-standard-size.jpg"
+        "https://estos-app.github.io/img/r7-list-actions-604.jpg",
+        "https://estos-app.github.io/img/r8-editor-rep-name-cut-604.jpg",
+        "https://estos-app.github.io/img/r1-prep-count-604.jpg",
+        "https://estos-app.github.io/img/palette-rest-dark-604.jpg"
       ],
       "applicationCategory": "HealthApplication",
       "operatingSystem": "iOS 18.0 or later",
       "availableOnDevice": "iPhone",
-      "inLanguage": ["en", "uk"],
+      "inLanguage": ["en", "uk", "es"],
       "contentRating": "4+",
       "installUrl": "https://apps.apple.com/app/id6817765756",
       "sameAs": "https://apps.apple.com/us/app/estos-tabata-interval-timer/id6817765756",
@@ -73,177 +143,235 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<nav class="bar wrap" aria-label="Main">
-<a class="logo" href="#top"><img src="assets/icon.png" width="240" height="240" alt="">Estos</a>
-<a class="text-btn" href="https://apps.apple.com/app/id6817765756">Get Estos</a>
-</nav>
-<header class="sec hero" id="top" style="--tone: var(--color-work)" data-arrive>
-<div class="wrap hero__grid">
-<div class="hero__copy">
-<h1 class="roll"><span>You do the work. Leave the timing to Estos.</span></h1>
-<p class="lead settle">A beautiful interval timer with a look, motion, palette and sounds of its own.</p>
-<div class="store settle">
-<a class="badge" href="https://apps.apple.com/app/id6817765756"><img src="assets/badge-black.svg" width="120" height="40" alt="Download on the App Store"></a>
-</div>
-<p class="fact settle">Free on the App Store, for iPhone on iOS&nbsp;18 and later.</p>
-</div>
-<div class="hero__devices">
-<figure class="device"><picture class="screen"><source type="image/webp" srcset="media/hero-list-480.webp 480w, media/hero-list-800.webp 800w" sizes="(max-width: 639px) 110px, 240px"><img src="media/hero-list-800.jpg" srcset="media/hero-list-480.jpg 480w, media/hero-list-800.jpg 800w" sizes="(max-width: 639px) 110px, 240px" width="800" height="1740" alt="The Estos timer list: Tabata, Morning HIIT, Core Circuit, Leg day and Plank ladder as slim cards."></picture><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt=""></picture></figure>
-<figure class="device"><picture class="screen"><source type="image/webp" srcset="media/editor-still-480.webp 480w, media/editor-still-800.webp 800w" sizes="(max-width: 639px) 110px, 240px"><img src="media/editor-still-800.jpg" srcset="media/editor-still-480.jpg 480w, media/editor-still-800.jpg 800w" sizes="(max-width: 639px) 110px, 240px" width="800" height="1740" alt="The Estos timer editor: prep, work, rest, reps and sets for a timer named Leg day."></picture><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt=""></picture></figure>
-<div class="stand" data-rec><figure class="device"><video class="screen" width="1206" height="2622" autoplay muted loop playsinline poster="media/r1-prep-count-800.jpg" aria-label="The Estos run screen counts down the prep from 3 to 1 and rolls into the first work interval."><source src="media/r1-prep-count.mp4" type="video/mp4" media="(min-width: 640px) and (prefers-reduced-motion: no-preference)"></video><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt=""></picture></figure><button class="rec__btn" type="button" aria-label="Play recording" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="rec__pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="rec__play" d="M5 2.5v11l9-5.5z"/></svg></button></div>
-</div>
-</div>
+<!-- type: software
+     deal: hero split, nav nav-cards (bare-header: the logo and one store button), close close-type, footer footer-columns (dealt again from footer-dark, sections-library.md:899), rhythm dark-band, buttons solid, mark ring (the app's icon in its place), type outfit, radius round, lit ground sage
+     effect: none (slot dropped, effects-usage.md:107: the split hero lists no effects, and both [data-visual] places neighbour the moment's section)
+     moments: line-carries-colour in #run
+     grounds: none beyond the tokens -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><img src="img/icon-48.png" srcset="img/icon-48.png 1x, img/icon-96.png 2x" width="48" height="48" alt="">Estos</a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://apps.apple.com/app/apple-store/id6817765756?pt=129480187&amp;ct=site&amp;mt=8">Get Estos for iPhone</a>
+    </div>
+  </div>
 </header>
-<main id="main">
-<section class="sec look" id="look" style="--tone: var(--color-rest)" data-arrive aria-labelledby="look-h">
-<div class="wrap look__grid">
-<div class="copy">
-<h2 class="roll" id="look-h"><span>Shapes drawn for Estos</span></h2>
-<p class="lead settle">Soft cards, puffy buttons and big digits. Each shape was drawn or picked for Estos, while many timer apps ship with the stock iOS look.</p>
-</div>
-<div class="crops">
-<picture class="crop crop--card"><source type="image/webp" srcset="media/look-card.webp"><img src="media/look-card.jpg" width="1066" height="420" loading="lazy" alt="A timer card from the Estos list: Tabata, 4:00, 8 reps, with a bar of green work and blue rest segments under it."></picture>
-<picture class="crop crop--button"><source type="image/webp" srcset="media/look-button.webp"><img src="media/look-button.jpg" width="428" height="195" loading="lazy" alt="The Add New button from the list's header, a white capsule with a soft shadow under it."></picture>
-<picture class="crop crop--digits"><source type="image/webp" srcset="media/look-digits.webp"><img src="media/look-digits.jpg" width="596" height="464" loading="lazy" alt="The run screen's big digits, 19, in the work interval's green."></picture>
-</div>
-</div>
-</section>
-<section class="sec pair" id="timers" style="--tone: var(--color-work)" data-arrive aria-label="The list and the editor">
-<div class="wrap pair__grid" data-chain>
-<article class="pair__item" aria-labelledby="timers-h">
-<div class="stand" data-rec><figure class="device"><video class="screen" width="1206" height="2622" autoplay muted playsinline preload="none" poster="media/r7-list-actions-800.jpg" aria-label="The timer list: a long press opens Edit, Duplicate, Share and Delete, a card is swiped away and brought back with Undo, then the cards jiggle in Reorder mode."><source src="media/r7-list-actions.mp4" type="video/mp4" media="(min-width: 640px) and (prefers-reduced-motion: no-preference)"></video><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt="" loading="lazy"></picture></figure><button class="rec__btn" type="button" aria-label="Play recording" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="rec__pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="rec__play" d="M5 2.5v11l9-5.5z"/></svg></button></div>
-<h2 class="roll" id="timers-h"><span>Slim cards keep your timers in view</span></h2>
-<p class="settle">Each card shows its total time, reps and sets.</p>
-<p class="actions settle">Edit, duplicate, share, delete, undo, reorder.</p>
-</article>
-<article class="pair__item" aria-labelledby="build-h">
-<div class="stand" data-rec><figure class="device"><video class="screen" width="1206" height="2622" muted playsinline preload="none" poster="media/r8-poster-800.jpg" aria-label="The timer editor: the seconds wheel turns, a rep gets its name, and the run screen shows that name as its title."><source src="media/r8-editor-rep-name.mp4" type="video/mp4" media="(min-width: 640px) and (prefers-reduced-motion: no-preference)"></video><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt="" loading="lazy"></picture></figure><button class="rec__btn" type="button" aria-label="Play recording" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="rec__pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="rec__play" d="M5 2.5v11l9-5.5z"/></svg></button></div>
-<h2 class="roll" id="build-h"><span>Build your own timer and name its reps</span></h2>
-<p class="settle">Set each interval on minute and second wheels. A named rep stands in for Work on the run screen.</p>
-</article>
-</div>
-</section>
-<section class="sec row row--flip" id="run" style="--tone: var(--color-work)" data-arrive aria-labelledby="run-h">
-<div class="wrap row__grid">
-<div class="copy">
-<h2 class="roll" id="run-h"><span>The whole workout on one screen</span></h2>
-<ul class="parts settle">
-<li>Your rep and your set</li>
-<li>The time left in the workout</li>
-<li>The interval’s name, in its color</li>
-<li>What comes next</li>
-<li>A grid you tap or drag to jump to any interval</li>
-</ul>
-</div>
-<div class="media">
-<div class="stand" data-rec><figure class="device"><video class="screen" width="1206" height="2622" autoplay muted loop playsinline preload="none" poster="media/r4-grid-jump-800.jpg" aria-label="The run screen: the grid fills as the workout runs, a drag across it names a stop, lifting jumps there and leaves an Undo chip."><source src="media/r4-grid-jump.mp4" type="video/mp4" media="(min-width: 640px) and (prefers-reduced-motion: no-preference)"></video><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt="" loading="lazy"></picture></figure><button class="rec__btn" type="button" aria-label="Play recording" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="rec__pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="rec__play" d="M5 2.5v11l9-5.5z"/></svg></button></div>
-</div>
-</div>
-</section>
-<section class="sec row" id="palette" style="--tone: var(--color-rest-between-sets)" data-arrive aria-labelledby="palette-h">
-<div class="wrap row__grid">
-<div class="copy">
-<h2 class="roll" id="palette-h"><span>Vivid colors do the talking</span></h2>
-<p class="lead settle">They tell work from rest, show where you are in a workout and mark what each button does, so you read less. Light or dark, Estos follows your iPhone.</p>
-<ul class="legend settle">
-<li style="--dot: var(--color-work)">Work</li>
-<li style="--dot: var(--color-rest)">Rest</li>
-<li style="--dot: var(--color-rest-between-sets)">Set break</li>
-<li style="--dot: var(--color-prep)">Prep</li>
-</ul>
-</div>
-<div class="media">
-<div class="stand" data-rec><figure class="device"><video class="screen" width="1206" height="2622" autoplay muted loop playsinline preload="none" poster="media/r3-work-rest-break-800.jpg" aria-label="One run crosses work, rest and a set break, and each interval takes its own color."><source src="media/r3-work-rest-break.mp4" type="video/mp4" media="(min-width: 640px) and (prefers-reduced-motion: no-preference)"></video><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt="" loading="lazy"></picture></figure><button class="rec__btn" type="button" aria-label="Play recording" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="rec__pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="rec__play" d="M5 2.5v11l9-5.5z"/></svg></button></div>
-</div>
-</div>
-</section>
-<section class="sec row row--flip" id="yours" style="--tone: var(--color-rest)" data-arrive aria-labelledby="yours-h">
-<div class="wrap row__grid">
-<div class="copy">
-<h2 class="roll" id="yours-h"><span>Every screen adapts to you</span></h2>
-<p class="lead settle">Turn up the text size, switch on Bold Text, Increase Contrast or Reduce Motion, or use VoiceOver.</p>
-<div class="tabs settle" role="tablist" aria-label="Accessibility settings">
-<button class="tab" type="button" role="tab" id="tab-std" aria-selected="true" aria-controls="tp-std ts-std">Use standard size</button>
-<button class="tab" type="button" role="tab" id="tab-big" aria-selected="false" aria-controls="tp-big ts-big" tabindex="-1">Turn up text size</button>
-<button class="tab" type="button" role="tab" id="tab-bold" aria-selected="false" aria-controls="tp-bold ts-bold" tabindex="-1">Switch on Bold Text</button>
-<button class="tab" type="button" role="tab" id="tab-con" aria-selected="false" aria-controls="tp-con ts-con" tabindex="-1">Increase Contrast</button>
-</div>
-<div class="tab-panels settle">
-<p role="tabpanel" id="tp-std" aria-labelledby="tab-std">The list at the iPhone’s standard text size.</p>
-<p role="tabpanel" id="tp-big" aria-labelledby="tab-big" hidden>At the largest accessibility size, every word on a card grows with it.</p>
-<p role="tabpanel" id="tp-bold" aria-labelledby="tab-bold" hidden>Bold Text steps each face one weight up.</p>
-<p role="tabpanel" id="tp-con" aria-labelledby="tab-con" hidden>Increase Contrast gives the interval colors darker values.</p>
-</div>
-</div>
-<div class="media">
-<figure class="device"><picture class="screen" id="ts-std"><source type="image/webp" srcset="media/list-standard-size-480.webp 480w, media/list-standard-size-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/list-standard-size-800.jpg" srcset="media/list-standard-size-480.jpg 480w, media/list-standard-size-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1739" loading="lazy" alt="The timer list at the standard text size."></picture><picture class="screen" id="ts-big" hidden><source type="image/webp" srcset="media/list-largest-size-480.webp 480w, media/list-largest-size-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/list-largest-size-800.jpg" srcset="media/list-largest-size-480.jpg 480w, media/list-largest-size-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1739" loading="lazy" alt="The timer list at the largest accessibility text size."></picture><picture class="screen" id="ts-bold" hidden><source type="image/webp" srcset="media/list-bold-text-480.webp 480w, media/list-bold-text-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/list-bold-text-800.jpg" srcset="media/list-bold-text-480.jpg 480w, media/list-bold-text-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1739" loading="lazy" alt="The timer list with Bold Text on."></picture><picture class="screen" id="ts-con" hidden><source type="image/webp" srcset="media/list-increase-contrast-480.webp 480w, media/list-increase-contrast-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/list-increase-contrast-800.jpg" srcset="media/list-increase-contrast-480.jpg 480w, media/list-increase-contrast-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1739" loading="lazy" alt="The timer list with Increase Contrast on."></picture><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt="" loading="lazy"></picture></figure>
-</div>
-</div>
-</section>
-<section class="sec row" id="import" style="--tone: var(--color-work)" data-arrive aria-labelledby="import-h">
-<div class="wrap row__grid">
-<div class="copy">
-<h2 class="roll" id="import-h"><span>Your timers come with you</span></h2>
-<p class="lead settle">Move from your old favorite timer app to your new one. Estos imports .tabata and .seconds files and adds them at the bottom of your list.</p>
-</div>
-<div class="media">
-<div class="stand" data-rec><figure class="device"><video class="screen" width="1206" height="2622" autoplay muted loop playsinline preload="none" poster="media/r9-import-tabata-800.jpg" aria-label="A .tabata file opens in Estos, a popup says how many timers came in, and they stand at the bottom of the list."><source src="media/r9-import-tabata.mp4" type="video/mp4" media="(min-width: 640px) and (prefers-reduced-motion: no-preference)"></video><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt="" loading="lazy"></picture></figure><button class="rec__btn" type="button" aria-label="Play recording" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="rec__pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="rec__play" d="M5 2.5v11l9-5.5z"/></svg></button></div>
-</div>
-</div>
-</section>
-<section class="sec free" id="free" style="--tone: var(--color-work)" data-arrive aria-labelledby="free-h">
-<div class="wrap free__body">
-<h2 class="roll" id="free-h"><span>Run any timer as often as you like.</span></h2>
-<p class="lead settle">Some interval timers let you run a timer once, or a few times a week, before you pay. Estos never limits a run, and it has no ads, no tracking and no account.</p>
-</div>
-</section>
-<section class="sec premium" id="premium" style="--tone: var(--color-rest)" data-arrive aria-labelledby="premium-h">
-<div class="wrap">
-<div class="premium__head">
-<h2 class="roll" id="premium-h"><span>Premium adds seven features to Estos</span></h2>
-<p class="lead settle">Siri, the Action button, Shortcuts, Apple Health, a Home Screen widget, unlimited timers and sharing. Choose a yearly subscription or a one-time purchase.</p>
-</div>
-<div class="prem__grid">
-<div class="prem__media"><figure class="device"><picture class="screen" id="ps-siri"><source type="image/webp" srcset="media/premium-siri-480.webp 480w, media/premium-siri-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/premium-siri-800.jpg" srcset="media/premium-siri-480.jpg 480w, media/premium-siri-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1740" alt="Siri on the Home Screen hearing Start Tabata in Estos." loading="lazy"></picture><picture class="screen" id="ps-action" hidden><source type="image/webp" srcset="media/premium-action-button-480.webp 480w, media/premium-action-button-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/premium-action-button-800.jpg" srcset="media/premium-action-button-480.jpg 480w, media/premium-action-button-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1740" alt="The Action button's list of Estos timers over the Home Screen." loading="lazy"></picture><picture class="screen" id="ps-shortcuts" hidden><source type="image/webp" srcset="media/premium-shortcuts-480.webp 480w, media/premium-shortcuts-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/premium-shortcuts-800.jpg" srcset="media/premium-shortcuts-480.jpg 480w, media/premium-shortcuts-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1739" alt="The Start Timer action in the Shortcuts app." loading="lazy"></picture><picture class="screen" id="ps-health" hidden><source type="image/webp" srcset="media/premium-apple-health-480.webp 480w, media/premium-apple-health-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/premium-apple-health-800.jpg" srcset="media/premium-apple-health-480.jpg 480w, media/premium-apple-health-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1739" alt="A finished workout saved in Apple Health under the timer's name." loading="lazy"></picture><picture class="screen" id="ps-widget" hidden><source type="image/webp" srcset="media/premium-widget-480.webp 480w, media/premium-widget-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/premium-widget-800.jpg" srcset="media/premium-widget-480.jpg 480w, media/premium-widget-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1739" alt="The Quick Start widget on an iPhone Home Screen." loading="lazy"></picture><picture class="screen" id="ps-sharing" hidden><source type="image/webp" srcset="media/premium-sharing-480.webp 480w, media/premium-sharing-800.webp 800w" sizes="(max-width: 639px) 160px, 300px"><img src="media/premium-sharing-800.jpg" srcset="media/premium-sharing-480.jpg 480w, media/premium-sharing-800.jpg 800w" sizes="(max-width: 639px) 160px, 300px" width="800" height="1739" alt="The share sheet sending an Estos timer file." loading="lazy"></picture><picture><source type="image/webp" srcset="assets/iphone-frame-675.webp"><img class="bezel" src="assets/iphone-frame-675.png" width="675" height="1380" alt="" loading="lazy"></picture></figure></div>
-<div class="prem__copy settle">
-<div class="tabs tabs--list" role="tablist" aria-label="Premium features">
-<button class="tab" type="button" role="tab" id="pt-siri" aria-selected="true" aria-controls="pp-siri ps-siri">Siri</button>
-<button class="tab" type="button" role="tab" id="pt-action" aria-selected="false" aria-controls="pp-action ps-action" tabindex="-1">Action button</button>
-<button class="tab" type="button" role="tab" id="pt-shortcuts" aria-selected="false" aria-controls="pp-shortcuts ps-shortcuts" tabindex="-1">Shortcuts</button>
-<button class="tab" type="button" role="tab" id="pt-health" aria-selected="false" aria-controls="pp-health ps-health" tabindex="-1">Apple Health</button>
-<button class="tab" type="button" role="tab" id="pt-widget" aria-selected="false" aria-controls="pp-widget ps-widget" tabindex="-1">Widget</button>
-<button class="tab" type="button" role="tab" id="pt-sharing" aria-selected="false" aria-controls="pp-sharing ps-sharing" tabindex="-1">Unlimited timers and sharing</button>
-</div>
-<div class="prem__panels">
-<div class="prem__panel" role="tabpanel" id="pp-siri" aria-labelledby="pt-siri" tabindex="0"><h3>Start a timer with Siri</h3><p>Say &ldquo;Start Tabata in Estos&rdquo; and your Tabata timer starts, even with your iPhone locked.</p></div>
-<div class="prem__panel" role="tabpanel" id="pp-action" aria-labelledby="pt-action" tabindex="0"><h3>Start Estos with the Action button</h3><p>A press brings up your timers or starts the one you picked.</p></div>
-<div class="prem__panel" role="tabpanel" id="pp-shortcuts" aria-labelledby="pt-shortcuts" tabindex="0"><h3>Add Estos to Shortcuts</h3><p>Add the Start Timer action to a shortcut of your own.</p></div>
-<div class="prem__panel" role="tabpanel" id="pp-health" aria-labelledby="pt-health" tabindex="0"><h3>Save runs to Apple Health</h3><p>Every finished workout is saved to Apple Health with its length and your timer’s name.</p></div>
-<div class="prem__panel" role="tabpanel" id="pp-widget" aria-labelledby="pt-widget" tabindex="0"><h3>Start a timer from a widget</h3><p>Start your timer in one tap from your Home Screen.</p></div>
-<div class="prem__panel" role="tabpanel" id="pp-sharing" aria-labelledby="pt-sharing" tabindex="0"><h3>Save and share your timers</h3><p>Save as many timers as you like, and send one to a friend or to your other devices.</p></div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="sec close" id="get" style="--tone: var(--color-work)" data-arrive aria-labelledby="close-h">
-<div class="wrap close__body">
-<img class="close__icon settle" src="assets/icon.png" width="240" height="240" alt="" loading="lazy">
-<h2 class="roll" id="close-h"><span>Get Estos for iPhone</span></h2>
-<p class="lead settle">Free on the App Store, for iPhone on iOS&nbsp;18 and later.</p>
-<a class="text-btn settle" href="https://apps.apple.com/app/id6817765756">Get Estos</a>
-</div>
-</section>
+
+<main id="top">
+  <section class="hero hero--split" id="hero" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <h1 id="hero-h">Interval timer for your iPhone workouts</h1>
+        <p class="hero__lead">Estos is a beautiful, snappy and fluid interval timer for Tabata, HIIT and circuit workouts. Every timer runs free, as often as you like.</p>
+        <div class="btn-row">
+          <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6817765756?pt=129480187&amp;ct=site&amp;mt=8"><img src="img/badge-black.svg" width="120" height="40" alt="Download on the App Store"></a>
+        </div>
+        <p class="t-small muted hero__note">iPhone, iOS 18 and later. English, Ukrainian and Spanish.</p>
+      </div>
+      <div class="hero__media frame span-6 start-7" data-media>
+        <div class="device" role="img" aria-label="The Estos timer list with five timers. A long press on a card opens Edit, Duplicate, Share and Delete, a swipe shows Edit and Delete, and Reorder moves Morning HIIT to the top.">
+          <div class="device__screen">
+            <picture>
+              <source type="image/webp" srcset="img/r7-list-actions-302.webp 302w, img/r7-list-actions-604.webp 604w" sizes="(max-width: 639px) 120px, 270px">
+              <img src="img/r7-list-actions-604.jpg" srcset="img/r7-list-actions-302.jpg 302w, img/r7-list-actions-604.jpg 604w" sizes="(max-width: 639px) 120px, 270px" width="604" height="1312" alt="" fetchpriority="high">
+            </picture>
+            <video src="media/r7-list-actions.mp4" poster="img/r7-list-actions-302.jpg" width="604" height="1312" muted loop playsinline preload="none"></video>
+          </div>
+          <picture class="device__bezel">
+            <source type="image/webp" srcset="img/iphone-frame-450.webp 450w, img/iphone-frame-675.webp 675w" sizes="(max-width: 639px) 140px, 300px">
+            <img src="img/iphone-frame-675.png" srcset="img/iphone-frame-450.png 450w, img/iphone-frame-675.png 675w" sizes="(max-width: 639px) 140px, 300px" width="675" height="1380" alt="">
+          </picture>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="build" aria-labelledby="build-h">
+    <div class="wrap">
+      <div class="grid fill">
+        <div class="span-5 split-col">
+          <h2 id="build-h">Build your own circuit</h2>
+          <p class="t-lead">Set prep, work and rest on the wheels, and reps and sets with the plus and minus buttons. Then name each rep&rsquo;s exercise, and your timer becomes a circuit. When a rep starts, its name replaces &ldquo;Work&rdquo; on screen, so you know which exercise to do. Rep names are free.</p>
+          <p>Switching from another timer? Estos imports .tabata and .seconds files, so your timers come with you.</p>
+        </div>
+        <div class="frame frame--fill span-6 start-7" data-media>
+          <div class="device" role="img" aria-label="The Estos editor: the Work wheel turns from 0:20 to 0:22, then Name reps opens Rep Names and Squats is typed into rep 1.">
+            <div class="device__screen">
+              <picture>
+                <source type="image/webp" srcset="img/r8-editor-rep-name-cut-302.webp 302w, img/r8-editor-rep-name-cut-604.webp 604w" sizes="(max-width: 639px) 250px, 270px">
+                <img src="img/r8-editor-rep-name-cut-604.jpg" srcset="img/r8-editor-rep-name-cut-302.jpg 302w, img/r8-editor-rep-name-cut-604.jpg 604w" sizes="(max-width: 639px) 250px, 270px" width="604" height="1312" alt="" loading="lazy" decoding="async">
+              </picture>
+              <video src="media/r8-editor-rep-name-cut.mp4" poster="img/r8-editor-rep-name-cut-302.jpg" width="604" height="1312" muted loop playsinline preload="none"></video>
+            </div>
+            <picture class="device__bezel">
+              <source type="image/webp" srcset="img/iphone-frame-450.webp 450w, img/iphone-frame-675.webp 675w" sizes="(max-width: 639px) 280px, 300px">
+              <img src="img/iphone-frame-675.png" srcset="img/iphone-frame-450.png 450w, img/iphone-frame-675.png 675w" sizes="(max-width: 639px) 280px, 300px" width="675" height="1380" alt="" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="run" data-moment="line-carries-colour" data-moment-opts='{"from": "base"}' aria-labelledby="run-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="grid fill">
+        <div class="span-5 split-col">
+          <div class="section-head">
+            <h2 id="run-h">The whole workout on one screen</h2>
+            <p>Your rep, your set, the time left and a grid of the workout share one screen with the digits.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="The run screen">
+            <button class="tab" type="button" role="tab" id="run-t1" aria-selected="true" aria-controls="run-p1 run-s1">Follow the count</button>
+            <button class="tab" type="button" role="tab" id="run-t2" aria-selected="false" aria-controls="run-p2 run-s2">Pause the run</button>
+            <button class="tab" type="button" role="tab" id="run-t3" aria-selected="false" aria-controls="run-p3 run-s3">Read the colors</button>
+            <button class="tab" type="button" role="tab" id="run-t4" aria-selected="false" aria-controls="run-p4 run-s4">Drag the grid</button>
+            <button class="tab" type="button" role="tab" id="run-t5" aria-selected="false" aria-controls="run-p5 run-s5">Match your iPhone</button>
+          </div>
+          <div class="run-panels">
+          <div role="tabpanel" id="run-p1" aria-labelledby="run-t1"><p>Prep counts you in, 3, 2, 1. The digits roll to 40 and the screen turns from gray to green as Squats starts.</p></div>
+          <div role="tabpanel" id="run-p2" aria-labelledby="run-t2" hidden><p>During Squats, the pause button flows into play and back under your finger. When rest starts, the screen turns blue.</p></div>
+          <div role="tabpanel" id="run-p3" aria-labelledby="run-t3" hidden><p>Work is green, rest is blue and a set break is plum. The grid marks each interval, so you see where you are.</p></div>
+          <div role="tabpanel" id="run-p4" aria-labelledby="run-t4" hidden><p>Drag along the grid and a label names the interval under your finger. Let go and the run jumps there, with an Undo button to take you back.</p></div>
+          <div role="tabpanel" id="run-p5" aria-labelledby="run-t5" hidden><p>Light or dark, Estos follows your iPhone. Every screen adapts to your text size, Bold Text, Increase Contrast, Reduce Motion and VoiceOver.</p></div>
+          </div>
+        </div>
+        <div class="frame frame--fill span-6 start-7" data-media>
+          <div class="device" role="img" aria-label="The run screen of Morning HIIT counts Prep 3, 2, 1, then turns green as Squats starts at 40.">
+            <div class="device__screen" id="run-s1" data-label="The run screen of Morning HIIT counts Prep 3, 2, 1, then turns green as Squats starts at 40.">
+              <picture>
+                <source type="image/webp" srcset="img/r1-prep-count-302.webp 302w, img/r1-prep-count-604.webp 604w" sizes="(max-width: 639px) 250px, 270px">
+                <img src="img/r1-prep-count-604.jpg" srcset="img/r1-prep-count-302.jpg 302w, img/r1-prep-count-604.jpg 604w" sizes="(max-width: 639px) 250px, 270px" width="604" height="1312" alt="" loading="lazy" decoding="async">
+              </picture>
+              <video src="media/r1-prep-count.mp4" poster="img/r1-prep-count-302.jpg" width="604" height="1312" muted loop playsinline preload="none"></video>
+            </div>
+            <div class="device__screen" id="run-s2" data-label="During Squats the pause button changes into play and back, rest starts and the screen turns blue, then the padlock closes and the controls dim." hidden>
+              <picture>
+                <source type="image/webp" srcset="img/r2-controls-302.webp 302w, img/r2-controls-604.webp 604w" sizes="(max-width: 639px) 250px, 270px">
+                <img src="img/r2-controls-604.jpg" srcset="img/r2-controls-302.jpg 302w, img/r2-controls-604.jpg 604w" sizes="(max-width: 639px) 250px, 270px" width="604" height="1312" alt="" loading="lazy" decoding="async">
+              </picture>
+              <video src="media/r2-controls.mp4" poster="img/r2-controls-302.jpg" width="604" height="1312" muted loop playsinline preload="none"></video>
+            </div>
+            <div class="device__screen" id="run-s3" data-label="The run screen moves through Squats in green, Rest in blue, Push-ups in green and Set break in plum, with the grid marking each interval." hidden>
+              <picture>
+                <source type="image/webp" srcset="img/r3-work-rest-break-302.webp 302w, img/r3-work-rest-break-604.webp 604w" sizes="(max-width: 639px) 250px, 270px">
+                <img src="img/r3-work-rest-break-604.jpg" srcset="img/r3-work-rest-break-302.jpg 302w, img/r3-work-rest-break-604.jpg 604w" sizes="(max-width: 639px) 250px, 270px" width="604" height="1312" alt="" loading="lazy" decoding="async">
+              </picture>
+              <video src="media/r3-work-rest-break.mp4" poster="img/r3-work-rest-break-302.jpg" width="604" height="1312" muted loop playsinline preload="none"></video>
+            </div>
+            <div class="device__screen" id="run-s4" data-label="A finger drags along the grid, a label names the interval under it, and the run jumps to Single-leg deadlift with an Undo button." hidden>
+              <picture>
+                <source type="image/webp" srcset="img/r4-grid-jump-302.webp 302w, img/r4-grid-jump-604.webp 604w" sizes="(max-width: 639px) 250px, 270px">
+                <img src="img/r4-grid-jump-604.jpg" srcset="img/r4-grid-jump-302.jpg 302w, img/r4-grid-jump-604.jpg 604w" sizes="(max-width: 639px) 250px, 270px" width="604" height="1312" alt="" loading="lazy" decoding="async">
+              </picture>
+              <video src="media/r4-grid-jump.mp4" poster="img/r4-grid-jump-302.jpg" width="604" height="1312" muted loop playsinline preload="none"></video>
+            </div>
+            <div class="device__screen" id="run-s5" data-label="The run screen in dark mode during Rest, at 20 seconds." hidden>
+              <picture>
+                <source type="image/webp" srcset="img/palette-rest-dark-302.webp 302w, img/palette-rest-dark-604.webp 604w" sizes="(max-width: 639px) 250px, 270px">
+                <img src="img/palette-rest-dark-604.jpg" srcset="img/palette-rest-dark-302.jpg 302w, img/palette-rest-dark-604.jpg 604w" sizes="(max-width: 639px) 250px, 270px" width="604" height="1312" alt="" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <picture class="device__bezel">
+              <source type="image/webp" srcset="img/iphone-frame-450.webp 450w, img/iphone-frame-675.webp 675w" sizes="(max-width: 639px) 280px, 300px">
+              <img src="img/iphone-frame-675.png" srcset="img/iphone-frame-450.png 450w, img/iphone-frame-675.png 675w" sizes="(max-width: 639px) 280px, 300px" width="675" height="1380" alt="" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing" aria-labelledby="pricing-h">
+    <div class="wrap">
+      <div class="grid fill">
+        <div class="span-5 split-col">
+          <h2 id="pricing-h">Every timer runs free</h2>
+          <p class="t-lead">More is on the way at today&rsquo;s price: iCloud sync, ready-made workout presets, detailed statistics, color themes, animated intervals and a Live Activity.</p>
+          <div class="plan-free stack-4" role="group" aria-labelledby="plan-free">
+            <h3 id="plan-free" class="t-card">Free</h3>
+            <ul class="checks">
+              <li>Unlimited runs</li>
+              <li>Rep names and circuits</li>
+              <li>Timer import</li>
+              <li>Screen lock</li>
+              <li>Synth cues, sound switches
+                <div class="cues">
+                  <button class="btn btn--secondary cue" type="button" data-cue="media/cue-synth.m4a" aria-pressed="false" aria-label="Play the Synth cue set"><span class="cue__fill" aria-hidden="true"></span><svg class="cue__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298zM16 9a5 5 0 0 1 0 6m3.364 3.364a9 9 0 0 0 0-12.728"/></svg>Synth</button>
+                </div></li>
+            </ul>
+            <p>Everything free today stays free for you.</p>
+          </div>
+        </div>
+        <article class="card card--plan is-featured span-6 start-7" aria-labelledby="plan-premium">
+          <picture class="plan__photo">
+            <source type="image/webp" srcset="img/premium-ropes-400.webp 400w, img/premium-ropes-800.webp 800w, img/premium-ropes-1200.webp 1200w" sizes="(max-width: 639px) 300px, (max-width: 1023px) 680px, 600px">
+            <img src="img/premium-ropes-800.jpg" srcset="img/premium-ropes-400.jpg 400w, img/premium-ropes-800.jpg 800w, img/premium-ropes-1200.jpg 1200w" sizes="(max-width: 639px) 300px, (max-width: 1023px) 680px, 600px" width="800" height="267" alt="A man swings two heavy battle ropes on a covered rooftop in late sun." loading="lazy" decoding="async" data-source="library" data-subject="a man training with battle ropes">
+          </picture>
+          <h3 id="plan-premium">Premium</h3>
+          <ul class="checks">
+            <li>Apple Health</li>
+            <li>Siri</li>
+            <li>Action button and Shortcuts</li>
+            <li>Home Screen widget</li>
+            <li>Ring Bells and Woodblock cues
+              <div class="cues">
+                <button class="btn btn--secondary cue" type="button" data-cue="media/cue-ring-bells.m4a" aria-pressed="false" aria-label="Play the Ring Bells cue set"><span class="cue__fill" aria-hidden="true"></span><svg class="cue__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298zM16 9a5 5 0 0 1 0 6m3.364 3.364a9 9 0 0 0 0-12.728"/></svg>Ring Bells</button>
+                <button class="btn btn--secondary cue" type="button" data-cue="media/cue-woodblock.m4a" aria-pressed="false" aria-label="Play the Woodblock cue set"><span class="cue__fill" aria-hidden="true"></span><svg class="cue__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298zM16 9a5 5 0 0 1 0 6m3.364 3.364a9 9 0 0 0 0-12.728"/></svg>Woodblock</button>
+              </div></li>
+            <li>Unlimited timers</li>
+            <li>Sharing</li>
+          </ul>
+          <p>Choose a yearly or monthly subscription, or a one-time purchase.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="questions" aria-labelledby="questions-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 split-col">
+          <h2 id="questions-h">Common questions</h2>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>Is Estos free?</h3><p>Yes, Estos is free to use. The free version runs your workouts as often as you like, with no run limit.</p></div>
+          <div class="faq__item"><h3>How do I cancel my subscription?</h3><p>In Estos, tap the Premium row in Settings, which reads &ldquo;Active&rdquo; while a subscription runs and opens Apple&rsquo;s subscription screen. Apple manages subscriptions.</p></div>
+          <div class="faq__item"><h3>How do I restore Premium?</h3><p>Open Settings in Estos and tap Restore Purchases.</p></div>
+          <div class="faq__item"><h3>Does Estos collect my data?</h3><p>No, Estos does not collect your data. Estos has no ads and no tracking, and you do not need an account.</p></div>
+        </div>
+        <p class="span-6 start-7"><a class="link" href="faq/">The rest of the questions, prices among them, are on the FAQ page.</a></p>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="footer">
-<div class="wrap footer__row">
-<a class="logo" href="#top"><img src="assets/icon.png" width="240" height="240" alt="" loading="lazy">Estos</a>
-<nav aria-label="Footer"><ul><li><a href="/support/">Support</a></li><li><a href="/faq/">FAQ</a></li><li><a href="mailto:estos.app@proton.me">estos.app@proton.me</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></li><li><a class="x-link" href="https://x.com/oleksandrhuba" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></li></ul></nav>
-<p class="footer__legal">&copy; 2026 Estos</p>
-</div>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Start your next workout with Estos</h2>
+        <p class="t-small muted">Every timer runs free, as often as you like.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="https://apps.apple.com/app/apple-store/id6817765756?pt=129480187&amp;ct=site&amp;mt=8">Get Estos for iPhone<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="stack-4">
+        <a class="nav__logo" href="#top"><img src="img/icon-48.png" srcset="img/icon-48.png 1x, img/icon-96.png 2x" width="48" height="48" alt="" loading="lazy" decoding="async">Estos</a>
+        <p class="footer__lede">HIIT, circuits &amp; more workouts</p>
+      </div>
+      <nav class="footer__nav" aria-label="Site"><a href="support/">Support</a><a href="faq/">FAQ</a><a href="mailto:estos.app@proton.me">estos.app@proton.me</a><a href="privacy/">Privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a><a href="https://x.com/oleksandrhuba">X</a></nav>
+      <div class="footer__legal">
+        <span>&copy; 2026 Estos</span>
+      </div>
+    </div>
+  </div>
 </footer>
-<script src="rec.js" defer></script>
-<script src="page.js" defer></script>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="media.js"></script>
 </body>
 </html>

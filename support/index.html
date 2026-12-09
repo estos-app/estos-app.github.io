@@ -1,62 +1,146 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-type="software" data-radius="round" data-ground="sage" data-buttons="solid" data-motion>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FBF6EA">
-<title>Estos support</title>
-<meta name="description" content="Contact Estos support, restore Premium purchases or cancel your annual subscription.">
-<meta property="og:title" content="Estos support">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estos interval timer support</title>
+<meta name="description" content="Estos is an interval timer for iPhone. Contact support, restore Premium purchases or cancel your subscription.">
+<meta property="og:title" content="Estos interval timer support">
+<meta property="og:description" content="Estos is an interval timer for iPhone. Contact support, restore Premium purchases or cancel your subscription.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://estos-app.github.io/og-image.png?v=3">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://estos-app.github.io/share.jpg?v=4">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="900">
 <meta property="og:url" content="https://estos-app.github.io/support/">
 <meta property="og:site_name" content="Estos">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://estos-app.github.io/support/">
-<link rel="icon" type="image/png" href="/assets/icon.png">
-<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="icon" type="image/png" href="/img/icon.png">
+<link rel="apple-touch-icon" href="/img/icon.png">
 <meta name="apple-itunes-app" content="app-id=6817765756">
-<link rel="stylesheet" href="../tokens.css">
-<link rel="stylesheet" href="../style.css">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="../fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/outfit-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Outfit";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/outfit-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/dm-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/dm-mono-latin-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/dm-mono-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+</style>
+<link rel="stylesheet" href="../assets/system.css">
+<link rel="stylesheet" href="../assets/ui/cards.css">
+<link rel="stylesheet" href="../assets/motion/motion.css">
+<link rel="stylesheet" href="../assets/layout/layout.css">
+<link rel="stylesheet" href="../landing.css">
+<style>footer.closing > .wrap { grid-template-rows: auto; align-content: start; } .closing__links > .footer__nav { align-content: flex-start; }</style><style>
+:root {
+  --p-bg: #ffffff; --p-surface: #f3f3f3; --p-ink: #2e2e2e; --p-muted: #6b6b6b;
+  --p-accent: #1e7e34; --p-accent-ink: #ffffff; --p-action: #1e7e34; --p-action-ink: #ffffff;
+  --p-inv-bg: #2e2e2e; --p-inv-surface: #3a3a3a; --p-inv-ink: #ffffff; --p-inv-muted: #a9a9a9;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #2e2e2e; --p-inv-action: #ffffff; --p-inv-action-ink: #2e2e2e;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-text: "Outfit", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+}
+</style>
 </head>
-<body class="secondary">
-<header class="masthead container">
-  <a class="brand" href="../" aria-label="Estos, home">
-    <img class="brand__icon" src="../assets/icon.png" width="240" height="240" alt="">
-    <span class="brand__name">Estos</span>
-  </a>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="../"><img src="../img/icon-48.png" srcset="../img/icon-48.png 1x, ../img/icon-96.png 2x" width="48" height="48" alt="">Estos</a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://apps.apple.com/app/apple-store/id6817765756?pt=129480187&amp;ct=site&amp;mt=8">Get Estos for iPhone</a>
+    </div>
+  </div>
 </header>
-<main class="secondary__main container">
-  <section aria-labelledby="support-title">
-    <div class="secondary__intro">
-    <h1 id="support-title" class="hero__title">Estos support</h1>
+
+<main id="top">
+  <section class="section" aria-labelledby="support-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h1 id="support-h">Estos support</h1>
+      </div>
+      <div class="faq">
+        <div class="faq__item">
+          <h2 class="t-card">Restore Premium</h2>
+          <p>Open Settings in Estos and tap Restore Purchases.</p>
+        </div>
+        <div class="faq__item">
+          <h2 class="t-card">Cancel your subscription</h2>
+          <p>In Estos, tap the Premium row in Settings, which reads "Active" while a subscription runs and opens Apple's subscription screen. You can also open Settings on your iPhone, tap your name, then Subscriptions, then Estos. Apple manages subscriptions.</p>
+        </div>
+        <div class="faq__item">
+          <h2 class="t-card">Email</h2>
+          <p><a class="link" href="mailto:estos.app@proton.me">estos.app@proton.me</a></p>
+        </div>
+      </div>
     </div>
-  <dl class="secondary__list">
-    <div class="secondary__row">
-      <dt>Restore Premium</dt>
-      <dd>Open Settings in Estos and tap Restore Purchases.</dd>
-    </div>
-    <div class="secondary__row">
-      <dt>Cancel your subscription</dt>
-      <dd>Open Settings on your iPhone, tap your name, then Subscriptions, then Estos. Apple manages subscriptions.</dd>
-    </div>
-    <div class="secondary__row">
-      <dt>Email</dt>
-      <dd><a href="mailto:estos.app@proton.me">estos.app@proton.me</a></dd>
-    </div>
-  </dl>
   </section>
 </main>
-<footer class="foot container">
-  <ul class="foot__links">
-    <li><a href="../privacy/">Privacy policy</a></li>
-    <li><a href="../support/" aria-current="page">Support</a></li>
-    <li><a href="../faq/">FAQ</a></li>
-    <li><a href="mailto:estos.app@proton.me">estos.app@proton.me</a></li>
-    <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></li>
-  </ul>
+
+<footer class="footer closing" id="contact" aria-label="Site links">
+  <div class="wrap">
+    <div class="closing__links">
+      <div class="stack-4">
+        <a class="nav__logo" href="../"><img src="../img/icon-48.png" srcset="../img/icon-48.png 1x, ../img/icon-96.png 2x" width="48" height="48" alt="" loading="lazy" decoding="async">Estos</a>
+        <p class="footer__lede">HIIT, circuits &amp; more workouts</p>
+      </div>
+      <nav class="footer__nav" aria-label="Site"><a href="../support/">Support</a><a href="../faq/">FAQ</a><a href="mailto:estos.app@proton.me">estos.app@proton.me</a><a href="../privacy/">Privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a><a href="https://x.com/oleksandrhuba">X</a></nav>
+      <div class="footer__legal">
+        <span>&copy; 2026 Estos</span>
+      </div>
+    </div>
+  </div>
 </footer>
+
+<script type="module" src="../assets/system.js"></script>
+<script type="module" src="../assets/motion/motion.js"></script>
 </body>
 </html>
