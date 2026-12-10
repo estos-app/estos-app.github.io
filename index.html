@@ -93,6 +93,8 @@
 }
 </style>
 <link rel="stylesheet" href="landing.css">
+<link rel="stylesheet" href="hero-photo.css">
+<link rel="stylesheet" href="tour.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
 <link rel="modulepreload" href="assets/moments/moments.js">
@@ -159,33 +161,35 @@
 </header>
 
 <main id="top">
-  <section class="hero hero--split" id="hero" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text grid hero__grid">
-      <div class="hero__text span-5">
-        <h1 id="hero-h">Interval timer for your iPhone workouts</h1>
-        <p class="hero__lead">Estos is a beautiful, snappy and fluid interval timer for Tabata, HIIT and circuit workouts. Every timer runs free, as often as you like.</p>
+  <section class="hero hero--photo" id="hero" data-enter aria-labelledby="hero-h">
+    <div class="hero__layers" aria-hidden="true">
+      <picture class="hero__scene">
+        <source media="(min-aspect-ratio: 1/1)" type="image/webp" srcset="hero/scene-wide-2240.webp 2240w, hero/scene-wide-3360.webp 3360w, hero/scene-wide-4480.webp 4480w" sizes="(min-width: 1440px) 2240px, 156vw">
+        <img src="hero/scene-tall-1360.webp" srcset="hero/scene-tall-1360.webp 1360w, hero/scene-tall-2040.webp 2040w" sizes="175vw" alt="" fetchpriority="high" decoding="async">
+      </picture>
+      <picture class="hero__cut">
+        <source media="(min-aspect-ratio: 1/1)" type="image/webp" srcset="hero/cut-wide-2240.webp 2240w, hero/cut-wide-3360.webp 3360w, hero/cut-wide-4480.webp 4480w" sizes="(min-width: 1440px) 2240px, 156vw">
+        <img src="hero/cut-tall-1360.webp" srcset="hero/cut-tall-1360.webp 1360w, hero/cut-tall-2040.webp 2040w" sizes="175vw" alt="" fetchpriority="high" decoding="async">
+      </picture>
+    </div>
+    <script>{const l=document.currentScript.previousElementSibling;Promise.all([...l.querySelectorAll('img')].map(i=>i.decode())).then(()=>l.classList.add('is-ready'),()=>{})}</script>
+    <div class="wrap hero__in">
+      <h1 id="hero-h"><span class="h-name">Estos</span>, the<br class="br-t"> interval<br class="br-w"> timer<br class="br-t"> for iPhone</h1>
+      <div class="hero__copy">
+        <p class="hero__lead">Run Tabata, HIIT and circuit workouts. Every timer runs free, as often as you like.</p>
         <div class="btn-row">
           <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6817765756?pt=129480187&amp;ct=site&amp;mt=8"><img src="img/badge-black.svg" width="120" height="40" alt="Download on the App Store"></a>
         </div>
-        <p class="t-small muted hero__note">iPhone, iOS 18 and later. English, Ukrainian and Spanish, with more languages on the way.</p>
+        <p class="t-small hero__note">iPhone, iOS 18 and later. English, Ukrainian and Spanish, with more languages on the way.</p>
       </div>
-      <div class="hero__media frame span-6 start-7" data-media>
-        <div class="device" role="img" aria-label="The Estos timer list with five timers. A long press on a card opens Edit, Duplicate, Share and Delete, a swipe shows Edit and Delete, and Reorder moves Morning HIIT to the top.">
-          <div class="device__screen">
-            <picture>
-              <source type="image/webp" srcset="img/r7-list-actions-302.webp 302w, img/r7-list-actions-604.webp 604w" sizes="(max-width: 639px) 120px, 270px">
-              <img src="img/r7-list-actions-604.jpg" srcset="img/r7-list-actions-302.jpg 302w, img/r7-list-actions-604.jpg 604w" sizes="(max-width: 639px) 120px, 270px" width="604" height="1312" alt="" fetchpriority="high">
-            </picture>
-            <video src="media/r7-list-actions.mp4" poster="img/r7-list-actions-302.jpg" width="604" height="1312" muted loop playsinline preload="none"></video>
-          </div>
-          <picture class="device__bezel">
-            <source type="image/webp" srcset="img/iphone-frame-450.webp 450w, img/iphone-frame-675.webp 675w" sizes="(max-width: 639px) 140px, 300px">
-            <img src="img/iphone-frame-675.png" srcset="img/iphone-frame-450.png 450w, img/iphone-frame-675.png 675w" sizes="(max-width: 639px) 140px, 300px" width="675" height="1380" alt="">
-          </picture>
-        </div>
-      </div>
-    </div></div>
+    </div>
   </section>
+
+  <div class="tour" data-tour hidden>
+    <div class="tour__stick">
+      <div class="wrap"><div class="grid"><div class="frame tour__frame span-6 start-7" data-media></div></div></div>
+    </div>
+  </div>
 
   <section class="section" id="build" aria-labelledby="build-h">
     <div class="wrap">
@@ -363,6 +367,7 @@
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="tour.js"></script>
 <script type="module" src="media.js"></script>
 </body>
 </html>
