@@ -2,22 +2,24 @@
 
 > Estos is a beautiful, snappy & fluid interval timer for iPhone.
 
-Key facts as of 14 November 2026:
+Key facts as of 9 December 2026:
 
-- Estos is an interval timer for iPhone in the Health & Fitness category. You do not need an account.
+- Estos is an interval timer for iPhone in the Health & Fitness category, for Tabata, HIIT and circuit workouts. It needs iOS 18 or later, and you do not need an account.
+- Estos is available in English, Ukrainian and Spanish for Latin America and for Spain.
 - You build a timer from prep, work, rest, reps, sets and rest between sets. The classic Tabata (20 seconds of work, 10 seconds of rest, 8 reps) is ready on first launch.
-- Big digits count down each interval, with your rep, your set and the time left in your workout right above. You can name the exercise on every work interval.
-- Estos counts down 3-2-1 before each interval ends, and your playlist plays on at its own volume under the cues. This works with the screen locked too.
-- The free version runs your workouts as often as you like, with no run limit. You can save 2 timers you create for free. Imported timers do not count toward that limit.
+- Big digits count down each interval, with your rep, your set and the time left in your workout right above. You can name the exercise on each rep, and a timer with named reps becomes a circuit.
+- By default, your playlist plays on at its own volume under the 3-2-1 countdown, with the screen locked too. Two free switches in Settings › Customize turn off the countdown sound or lower other audio during cues.
+- The free version runs your workouts as often as you like, with no run limit. You can save 2 timers for free, and the classic Tabata added on first launch counts toward that limit. Imported timers do not count toward it.
 - Estos imports .tabata and .seconds files, so you keep your routine. Import is free.
-- Premium adds unlimited saved timers, sharing to friends or your other devices, and a Home Screen widget. It costs $9.99 a year or $24.99 once in the US App Store.
+- Premium adds eight things: Apple Health, Siri, the Action button, Shortcuts, a Home Screen widget, the Ring Bells and Woodblock cue sets, unlimited saved timers and sharing.
+- Premium costs $9.99 a year, $2.99 a month or $24.99 once in the US App Store, as of 9 December 2026.
 - The App Store privacy label reads "Data Not Collected". Estos has no ads and no tracking. Timers and settings stay on the iPhone, and deleting the app deletes them. Apple processes Premium payments.
-- Turn up the text size, switch on Bold Text or use VoiceOver, and every screen adapts to you.
+- Turn up the text size, switch on Bold Text, Increase Contrast or Reduce Motion, or use VoiceOver, and every screen adapts to you.
 
 ## Pages
 
 - [Estos home page](https://estos-app.github.io/): what Estos is and how it works
-- [Estos FAQ](https://estos-app.github.io/faq/): answers about free use, saved timers, price, music, import, privacy, larger text and VoiceOver
+- [Estos FAQ](https://estos-app.github.io/faq/): answers about free use, saved timers, price, music and sound switches, import, privacy and accessibility
 - [Privacy](https://estos-app.github.io/privacy/): the Estos privacy page
 - [Support](https://estos-app.github.io/support/): the Estos support page
 
