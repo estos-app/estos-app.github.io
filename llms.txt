@@ -13,7 +13,7 @@ Key facts as of 9 December 2026:
 - Estos imports .tabata and .seconds files, so you keep your routine. Import is free.
 - Premium adds eight things: Apple Health, Siri, the Action button, Shortcuts, a Home Screen widget, the Ring Bells and Woodblock cue sets, unlimited saved timers and sharing.
 - Premium costs $9.99 a year, $2.99 a month or $24.99 once in the US App Store, as of 9 December 2026.
-- More is on the way at today's price: an Apple Watch app, iCloud sync, ready-made workout presets, detailed statistics, color themes, animated intervals and a Live Activity. None of them has shipped yet.
+- More is on the way at today's price: an Apple Watch app, routines that run several timers back to back, iCloud sync, ready-made workout presets, detailed statistics, color themes, animated intervals and a Live Activity. None of them has shipped yet.
 - The App Store privacy label reads "Data Not Collected". Estos has no ads and no tracking. Timers and settings stay on the iPhone, and deleting the app deletes them. Apple processes Premium payments.
 - Turn up the text size, switch on Bold Text, Increase Contrast or Reduce Motion, or use VoiceOver, and every screen adapts to you.
 
