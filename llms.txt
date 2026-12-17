@@ -6,7 +6,7 @@ Key facts as of 9 December 2026:
 
 - Estos is an interval timer for iPhone in the Health & Fitness category, for Tabata, HIIT and circuit workouts. It needs iOS 18 or later, and you do not need an account.
 - Estos is available in English, Ukrainian and Spanish for Latin America and for Spain, with more languages on the way.
-- You build a timer from prep, work, rest, reps, sets and rest between sets. The classic Tabata (20 seconds of work, 10 seconds of rest, 8 reps) is ready on first launch.
+- You build a timer from prep, work, rest, reps, sets and rest between sets. Add time to ease in before your first set and to wind down after your last. The run screen names each stage. The classic Tabata (20 seconds of work, 10 seconds of rest, 8 reps) is ready on first launch.
 - Big digits count down each interval, with your rep, your set and the time left in your workout right above. You can name the exercise on each rep, and a timer with named reps becomes a circuit.
 - By default, your playlist plays on at its own volume under the 3-2-1 countdown, with the screen locked too. Two free switches in Settings › Customize turn off the countdown sound or lower other audio during cues.
 - The free version runs your workouts as often as you like, with no run limit. You can save 2 timers for free, and the classic Tabata added on first launch counts toward that limit. Imported timers do not count toward it.
